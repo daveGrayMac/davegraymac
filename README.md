@@ -14,23 +14,25 @@ I'm a Senior DevOps Engineer, currently working at HawkEye Innovations. Revoluti
 
 ### Current Tech-Stack
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/terraform.png" alt="Terraform" width="60" height="60"/>
+  <img src="./assets/terraform.svg" alt="Terraform" width="60" height="60"/>
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="60" height="60"/>
+  <img src="./assets/aws.svg" alt="AWS" width="60" height="60"/>
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="60" height="60"/>
+  <img src="./assets/python.svg" alt="Python" width="60" height="60"/>
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="60" height="60"/>
+  <img src="./assets/docker.svg" alt="Docker" width="60" height="60"/>
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="Nginx" width="60" height="60"/>
+  <img src="./assets/nginx.svg" alt="Nginx" width="60" height="60"/>
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="60" height="60"/>
+  <img src="./assets/react.svg" alt="React" width="60" height="60"/>
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="60" height="60"/>
+  <img src="./assets/ts.svg" alt="TypeScript" width="60" height="60"/>
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="60" height="60"/>
+  <img src="./assets/js.svg" alt="JavaScript" width="60" height="60"/>
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="REST API" width="60" height="60"/>
+  <img src="./assets/postman.svg" alt="REST API" width="60" height="60"/>
   &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="60" height="60"/>
+  <img src="./assets/github.svg" alt="GitHub" width="60" height="60"/>
+  &nbsp;&nbsp;
+  <img src="./assets/claude-code.svg" alt="Claude Code" width="60" height="60"/>
 </p>
